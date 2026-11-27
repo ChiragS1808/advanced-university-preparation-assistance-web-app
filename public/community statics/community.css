@@ -1,0 +1,42 @@
+.modal-custom-header{
+    background-color:  #f5f4ff;
+    .modal-custom-title{
+        color: #252735;
+    }
+    border-bottom: 1px solid #EEEEF2;
+}
+/* .post-writing-area{
+    background-color: ;
+    border: 	1px solid #E8E9EF ;
+    border-radius: 10px;
+      color: #858b9b;
+    opacity: 1;
+} */
+
+.post-writing-area {
+    background-color: #f5f4ff;
+    border-radius: 16px;
+}
+
+/* Common Bootstrap form-control customization */
+.post-writing-area .form-control {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    color: #333;
+    font-size: 16px;
+}
+
+.chip{
+    background-color:#f5f4ff;
+    border:1px solid #E9EAF0 ;
+    border-radius: 8px;
+}
+
+.button-cutsom{
+    background-color: #4438CA;
+    color:white;
+     --bs-btn-hover-color: #ffffff;
+      --bs-btn-hover-bg: #3529B5;
+}
