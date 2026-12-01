@@ -27,3 +27,7 @@ app.get("/",(req,res)=>{
     res.render("home/index.ejs");
 });
 
+
+// app.get("/authentication",(req,res)=>{
+//     res.render("authentication/authentication.ejs");
+// })

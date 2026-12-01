@@ -24,18 +24,19 @@
             <a class="nav-link" href="/contact us page">Contact Us</a>
           </li>
           <li class="nav-item">
-            <div class="dropdown" id="userDropdown" style="display:none;">
+            <!-- <div class="dropdown" id="userDropdown" style="display:none;">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" id="userNav">User</a>
               <ul class="dropdown-menu">
-                <li> <a class="dropdown-item text-danger" href="/login" id="logoutBtn">Logout</a>
+                <li> <a class="dropdown-item text-danger" href="/authentication" id="logoutBtn">Logout</a>
                 </li>
-
               </ul>
-            </div>
-            <a class="nav-link" id="loginNav" href="signin page/login.ejs">Register/sign in</a>
+            </div> -->
+            <button class="btn" data-bs-toggle="modal" data-bs-target="#Registrationform">Register/sign in</button>
+            <!-- <a class="nav-link"  id="loginNav" href="/authentication">Register/sign in</a> -->
           </li>
         </ul>
       </div>
     </div>
   </nav>
   <!-- navbar ending -->
+   <%- include("../authentication/authentication.ejs") %>
